@@ -2,7 +2,7 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { beforeEach, describe, expect, test } from "vitest";
-import { _clearAudioCacheForTests, audioCacheKey, checkSpokenScript, sarvamSTT, speakToTelegram, telegramDownload } from "../agent/lib/voice";
+import { _clearAudioCacheForTests, audioCacheKey, checkSpokenScript, sarvamSTT, speakToTelegram, telegramDownload, plainWords } from "../agent/lib/voice";
 
 process.env.PAHAT_AUDIO_CACHE_DIR = mkdtempSync(join(tmpdir(), "pahat-test-"));
 
@@ -85,5 +85,13 @@ describe("voice in (fake network)", () => {
     const form = calls[2].init!.body as FormData;
     expect(form.get("model")).toBe("saaras:v4");
     expect(form.get("language_code")).toBe("unknown");
+  });
+});
+
+describe("plainWords", () => {
+  test("keeps our jargon out of what he hears", () => {
+    expect(plainWords("अकरा रुपयांच्या ट्रिप वायरपेक्षा कमी", "mr")).toBe("अकरा रुपयांच्या मर्यादेपेक्षा कमी");
+    expect(plainWords("ट्रिपवायर लक्षात ठेवा", "mr")).toBe("मर्यादा लक्षात ठेवा");
+    expect(plainWords("ट्रिपवायर से कम", "hi")).toBe("सीमा से कम");
   });
 });

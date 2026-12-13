@@ -2,7 +2,7 @@ import { defineTool } from "eve/tools";
 import { isChannel } from "eve/channels";
 import { z } from "zod";
 import telegram from "../channels/telegram";
-import { checkSpokenScript, speakToTelegram } from "../lib/voice";
+import { checkSpokenScript, plainWords, speakToTelegram } from "../lib/voice";
 
 /**
  * Voice out. UNTESTED LIVE: needs SARVAM_API_KEY and TELEGRAM_BOT_TOKEN.
@@ -12,12 +12,13 @@ import { checkSpokenScript, speakToTelegram } from "../lib/voice";
  */
 export default defineTool({
   description:
-    "Send the farmer a short voice note (Sarvam text-to-speech → Telegram voice bubble). Write a SPOKEN script, not the text brief: numbers in words, no digits, no ₹ or emoji, plain sentences, under ~80 words, tripwire last. Always also send the text brief. If the script breaks the rules the tool returns the problems; fix them and call again.",
+    "Send the farmer a short voice note (Sarvam text-to-speech → Telegram voice bubble). Write a SPOKEN script, not the text brief: numbers in words, no digits, no ₹ or emoji, plain sentences, under ~80 words, the sell condition last. Always also send the text brief. If the script breaks the rules the tool returns the problems; fix them and call again.",
   inputSchema: z.object({
     script: z.string().min(1),
     lang: z.enum(["mr", "hi"]),
   }),
-  async execute({ script, lang }, ctx) {
+  async execute({ script: written, lang }, ctx) {
+    const script = plainWords(written, lang);
     const check = checkSpokenScript(script);
     if (!check.ok) return { sent: false, error: "script_rejected", problems: check.problems };
     const sarvamKey = process.env.SARVAM_API_KEY;

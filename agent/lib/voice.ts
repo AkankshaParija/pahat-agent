@@ -202,3 +202,15 @@ export async function speakToTelegram(args: {
 export function _clearAudioCacheForTests(): void {
   memCache.clear();
 }
+
+/**
+ * "Tripwire" is our word, not the farmer's. The prompt says not to use it, and a
+ * small model still slipped it into a voice script, so it is replaced in code.
+ */
+export function plainWords(script: string, lang: VoiceLang): string {
+  const limit = lang === "mr" ? "मर्यादे" : "सीमा";
+  return script
+    .replace(/ट्रिप\s?वायर(?=पेक्षा)/g, limit)
+    .replace(/ट्रिप\s?वायर/g, lang === "mr" ? "मर्यादा" : "सीमा")
+    .replace(/trip\s?wire/gi, "limit");
+}
