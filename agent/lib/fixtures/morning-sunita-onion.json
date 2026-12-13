@@ -1,0 +1,65 @@
+{
+  "id": "sunita-onion",
+  "farmer": "sunita",
+  "now": "2026-11-23T05:45:00+05:30",
+  "notes": "Ours. Second farmer: onion, Hindi, different mandis. Same code. Her lot is cured onions ready to sell; no spray question today.",
+  "weather": {
+    "app": {
+      "text": "Saaf mausam. 10% baarish. Hawa 12 km/h.",
+      "rainProb": 0.1,
+      "rainAfterLocalHour": 0,
+      "windKmh": 12,
+      "observedAt": "2026-11-23T05:30:00+05:30"
+    },
+    "radio": {
+      "text": "Agle do din mausam saaf rahega, baarish ki sambhavna kam.",
+      "observedAt": "2026-11-22T19:30:00+05:30"
+    },
+    "live": null
+  },
+  "messages": [
+    {
+      "kind": "trader",
+      "text": "Aaj Devgaon mandi pyaz ₹1,600-1,900 quintal, tamatar ₹1,300 modal.",
+      "observedAt": "2026-11-22T19:00:00+05:30"
+    },
+    {
+      "kind": "neighbour",
+      "text": "Shivpur mandi mein pyaz ₹19 kilo, tempo ₹1,800.",
+      "observedAt": "2026-11-22T17:00:00+05:30"
+    }
+  ],
+  "prices": [
+    {
+      "id": "portal",
+      "kind": "portal",
+      "mandi": "Devgaon",
+      "commodity": "onion",
+      "unit": "per_quintal",
+      "min": 1400,
+      "max": 2000,
+      "modal": 1700,
+      "observedAt": "2026-11-21T17:00:00+05:30"
+    }
+  ],
+  "forwards": [],
+  "label": {
+    "product": "thrips insecticide (fictional)",
+    "phiDays": 3,
+    "rainFreeHours": 6,
+    "text": "Do not apply within 3 days of harvest. Avoid spraying if rain expected within 6 hours."
+  },
+  "lot": {
+    "crop": "onion",
+    "kg": 2000,
+    "ripeDaysLeft": 10,
+    "spoilagePerDay": 0.01,
+    "overripePerDay": 0.02,
+    "rainCrackLoss": 0.03
+  },
+  "sprayFor": null,
+  "plannedHarvests": [],
+  "soil": {
+    "dryTop": true
+  }
+}

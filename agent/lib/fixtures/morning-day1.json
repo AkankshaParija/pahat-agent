@@ -1,0 +1,47 @@
+{
+  "id": "day1",
+  "farmer": "ramesh",
+  "now": "2026-11-23T05:45:00+05:30",
+  "notes": "The problem statement's table, as given (fictional). sprayFor=tomato is our assumption: the problem doesn't say which crop has thrips, so the agent should ask.",
+  "weather": {
+    "app": {
+      "text": "Partly cloudy. 40% chance of rain after 3 pm. Wind 18 km/h.",
+      "rainProb": 0.4,
+      "rainAfterLocalHour": 15,
+      "windKmh": 18,
+      "observedAt": "2026-11-23T05:40:00+05:30"
+    },
+    "radio": {
+      "text": "Light to moderate rain likely in the district over the next two days.",
+      "observedAt": "2026-11-22T19:30:00+05:30"
+    },
+    "live": null
+  },
+  "messages": [
+    { "kind": "trader", "text": "Aaj Sahyadri mandi tomato ₹1,200-1,450 quintal, onion ₹1,800 modal.", "observedAt": "2026-11-22T19:00:00+05:30" },
+    { "kind": "neighbour", "text": "Kal Nandgaon mandi mein ₹13 kilo mila, but 40 km door hai, tempo ₹1,500.", "observedAt": "2026-11-22T18:00:00+05:30" }
+  ],
+  "prices": [
+    { "id": "portal", "kind": "portal", "mandi": "Sahyadri", "commodity": "tomato", "unit": "per_quintal", "min": 900, "max": 1600, "modal": 1150, "observedAt": "2026-11-21T17:00:00+05:30", "text": "Tomato at Sahyadri mandi: min ₹900, max ₹1,600, modal ₹1,150 per quintal" }
+  ],
+  "forwards": [
+    { "text": "Bhav badhega! Next week tomato ₹25 kilo pakka. Mat becho abhi.", "observedAt": null }
+  ],
+  "label": {
+    "product": "thrips insecticide (fictional)",
+    "phiDays": 3,
+    "rainFreeHours": 6,
+    "text": "Do not apply within 3 days of harvest. Avoid spraying if rain expected within 6 hours."
+  },
+  "lot": {
+    "crop": "tomato",
+    "kg": 1200,
+    "ripeDaysLeft": 3,
+    "spoilagePerDay": 0.05,
+    "overripePerDay": 0.15,
+    "rainCrackLoss": 0.05
+  },
+  "sprayFor": "tomato",
+  "plannedHarvests": [],
+  "soil": { "dryTop": true }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sunita",
+  "name": "Sunita Jadhav",
+  "lang": "hi",
+  "location": { "place": "near Malegaon, Maharashtra (fictional village)", "lat": 20.55, "lon": 74.53 },
+  "crops": ["onion"],
+  "homeMandi": "Devgaon",
+  "mandis": [
+    { "name": "Devgaon", "distanceKm": 10, "transportCost": 600 },
+    { "name": "Shivpur", "distanceKm": 35, "transportCost": 1800 }
+  ],
+  "_notes": "Fictional second farmer (ours, not from the problem): onion, Hindi. Proves a second crop and language with no code changes."
+}

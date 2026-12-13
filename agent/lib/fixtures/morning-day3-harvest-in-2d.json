@@ -1,0 +1,64 @@
+{
+  "id": "day3-harvest-in-2d",
+  "farmer": "ramesh",
+  "now": "2026-11-25T05:45:00+05:30",
+  "notes": "Ours. Dry, calm morning, but the next tomato picking is already planned in 2 days, so the 3-day label rule blocks a tomato spray.",
+  "weather": {
+    "app": {
+      "text": "Sunny. 5% chance of rain. Wind 5 km/h.",
+      "rainProb": 0.05,
+      "rainAfterLocalHour": 0,
+      "windKmh": 5,
+      "observedAt": "2026-11-25T05:40:00+05:30"
+    },
+    "radio": null,
+    "live": null
+  },
+  "messages": [
+    {
+      "kind": "trader",
+      "text": "Aaj Sahyadri mandi tomato ₹1,200-1,400 quintal.",
+      "observedAt": "2026-11-24T19:00:00+05:30"
+    }
+  ],
+  "prices": [
+    {
+      "id": "portal",
+      "kind": "portal",
+      "mandi": "Sahyadri",
+      "commodity": "tomato",
+      "unit": "per_quintal",
+      "min": 900,
+      "max": 1600,
+      "modal": 1150,
+      "observedAt": "2026-11-24T17:00:00+05:30",
+      "text": "Tomato at Sahyadri mandi: min ₹900, max ₹1,600, modal ₹1,150 per quintal"
+    }
+  ],
+  "forwards": [
+    {
+      "text": "Bhav badhega! Next week tomato ₹25 kilo pakka. Mat becho abhi.",
+      "observedAt": null
+    }
+  ],
+  "label": {
+    "product": "thrips insecticide (fictional)",
+    "phiDays": 3,
+    "rainFreeHours": 6,
+    "text": "Do not apply within 3 days of harvest. Avoid spraying if rain expected within 6 hours."
+  },
+  "lot": {
+    "crop": "tomato",
+    "kg": 800,
+    "ripeDaysLeft": 5,
+    "spoilagePerDay": 0.05,
+    "overripePerDay": 0.15,
+    "rainCrackLoss": 0.05,
+    "earliestHarvestDay": 2
+  },
+  "sprayFor": "tomato",
+  "plannedHarvests": [],
+  "soil": {
+    "dryTop": false
+  }
+}

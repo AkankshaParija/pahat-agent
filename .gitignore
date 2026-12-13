@@ -1,0 +1,15 @@
+node_modules
+.env*
+!.env.example
+.eve
+.vercel
+.next
+.output
+.nitro
+dist
+.DS_Store
+*.tsbuildinfo
+*.ogg
+*.mp3
+*.wav
+.audio-cache

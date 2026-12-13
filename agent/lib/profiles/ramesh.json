@@ -1,0 +1,13 @@
+{
+  "id": "ramesh",
+  "name": "Ramesh Patil",
+  "lang": "mr",
+  "location": { "place": "near Nashik, western Maharashtra (fictional village)", "lat": 20.0, "lon": 73.79 },
+  "crops": ["tomato", "onion"],
+  "homeMandi": "Sahyadri",
+  "mandis": [
+    { "name": "Sahyadri", "distanceKm": 8, "transportCost": 0, "transportAssumed": true },
+    { "name": "Nandgaon", "distanceKm": 40, "transportCost": 1500 }
+  ],
+  "_notes": "Sahyadri local transport is not given in the problem: assumed ₹0 (farmer can correct). Nandgaon: 40 km, tempo ₹1,500 (Dattu)."
+}
